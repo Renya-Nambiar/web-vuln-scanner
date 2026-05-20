@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Web Vulnerability Scanner
-Author: Your Name
+Author: Renya-Nambiar
 Description: Scans web applications for common vulnerabilities
              including SQLi, XSS, Open Redirect, and more.
 """
@@ -22,7 +22,7 @@ BANNER = """
 ╔══════════════════════════════════════════════╗
 ║         Web Vulnerability Scanner           ║
 ║         PG Cybersecurity Project            ║
-║         github.com/yourusername/web-vuln-scanner ║
+║         github.com/Renya-Nambiar/web-vuln-scanner ║
 ╚══════════════════════════════════════════════╝
 """
 
